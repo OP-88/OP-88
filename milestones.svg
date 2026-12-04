@@ -20,13 +20,13 @@
     </g>
     <text x="38" y="24" class="cat-title">Commits</text>
     <text x="14" y="48" class="rank-title">Hyper Committer</text>
-    <text x="14" y="65" class="val-text">574</text>
+    <text x="14" y="65" class="val-text">575</text>
     
     <!-- Progress bar -->
     <text x="14" y="82" class="rank-lbl">RANK</text>
     <rect x="44" y="75" width="160" height="5" class="bar-bg"/>
-    <rect x="44" y="75" width="35" height="5" class="bar-fill"/>
-    <text x="212" y="82" class="rank-lbl">22%</text>
+    <rect x="44" y="75" width="36" height="5" class="bar-fill"/>
+    <text x="212" y="82" class="rank-lbl">23%</text>
   </g>
 
   <g transform="translate(282, 12)">
@@ -100,7 +100,7 @@
     </g>
     <text x="38" y="24" class="cat-title">Tenure</text>
     <text x="14" y="48" class="rank-title">2.4 Years Active</text>
-    <text x="14" y="65" class="val-text">873 Days</text>
+    <text x="14" y="65" class="val-text">874 Days</text>
     
     <!-- Progress bar -->
     <text x="14" y="82" class="rank-lbl">RANK</text>
