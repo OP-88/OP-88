@@ -20,13 +20,13 @@
     </g>
     <text x="38" y="24" class="cat-title">Commits</text>
     <text x="14" y="48" class="rank-title">Hyper Committer</text>
-    <text x="14" y="65" class="val-text">604</text>
+    <text x="14" y="65" class="val-text">539</text>
     
     <!-- Progress bar -->
     <text x="14" y="82" class="rank-lbl">RANK</text>
     <rect x="44" y="75" width="160" height="5" class="bar-bg"/>
-    <rect x="44" y="75" width="38" height="5" class="bar-fill"/>
-    <text x="212" y="82" class="rank-lbl">24%</text>
+    <rect x="44" y="75" width="33" height="5" class="bar-fill"/>
+    <text x="212" y="82" class="rank-lbl">21%</text>
   </g>
 
   <g transform="translate(282, 12)">
@@ -36,7 +36,7 @@
     </g>
     <text x="38" y="24" class="cat-title">Followers</text>
     <text x="14" y="48" class="rank-title">Network Anchor</text>
-    <text x="14" y="65" class="val-text">328</text>
+    <text x="14" y="65" class="val-text">329</text>
     
     <!-- Progress bar -->
     <text x="14" y="82" class="rank-lbl">RANK</text>
@@ -68,13 +68,13 @@
     </g>
     <text x="38" y="24" class="cat-title">Stars Earned</text>
     <text x="14" y="48" class="rank-title">Rising Signal</text>
-    <text x="14" y="65" class="val-text">21 Stars</text>
+    <text x="14" y="65" class="val-text">22 Stars</text>
     
     <!-- Progress bar -->
     <text x="14" y="82" class="rank-lbl">RANK</text>
     <rect x="44" y="75" width="160" height="5" class="bar-bg"/>
-    <rect x="44" y="75" width="67" height="5" class="bar-fill"/>
-    <text x="212" y="82" class="rank-lbl">42%</text>
+    <rect x="44" y="75" width="70" height="5" class="bar-fill"/>
+    <text x="212" y="82" class="rank-lbl">44%</text>
   </g>
 
   <g transform="translate(282, 121)">
